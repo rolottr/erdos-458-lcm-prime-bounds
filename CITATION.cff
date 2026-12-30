@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its proofs or finite checks."
+title: "Erdős #458: LCM bounds and prime powers in consecutive prime gaps"
+type: software
+authors:
+  - given-names: Nicolas Fernando
+    family-names: Martini
+    email: nmartini.dev@gmail.com
+version: 0.1.0
+date-released: "2026-12-30"
+license: Apache-2.0
+repository-code: "https://github.com/rolottr/erdos-458-lcm-prime-bounds"

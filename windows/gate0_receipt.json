@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "fault_cases": [
+    "equality",
+    "maximum",
+    "window"
+  ],
+  "script_sha256": "c1ab33394f24a6a4279b95d361489dc9479e6913ee3ee6a5829f54c463e0786c",
+  "stdout_sha256": "0f7c5577ac7bbac9e616535106442517952b8c660fbb4ecab71fbe16c0c98b76"
+}

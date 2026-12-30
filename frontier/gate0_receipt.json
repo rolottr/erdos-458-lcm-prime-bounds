@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "fault_cases": [
+    "scan",
+    "gap",
+    "threshold"
+  ],
+  "script_sha256": "5e42a3979c862a68f9f37cdf0478b1907932571a20a9d9975f079879f74188e8",
+  "stdout_sha256": "670396f88f137ddcd8b4cee389688374fab7b5e1bc90151aa40b30aab016514f"
+}

@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "fault_cases": [
+    "strict_bound"
+  ],
+  "script_sha256": "0927a9f594c22cb501949ca8f04aee6f41c6ab42fe1fb91a45ccddd937405616",
+  "stdout_sha256": "fbfc4e172485f277bdf72def93793934c0b6984f9dcb11fd652479f709b0dfee"
+}

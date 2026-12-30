@@ -1,0 +1,13 @@
+{
+  "constants": {
+    "anchors": 389,
+    "cap": "11/30",
+    "cutoff": 128,
+    "end": 40000,
+    "gaps": 4202,
+    "mass": "41/42",
+    "short_cap": "18/77"
+  },
+  "script": "verify.py",
+  "script_sha256": "0927a9f594c22cb501949ca8f04aee6f41c6ab42fe1fb91a45ccddd937405616"
+}
